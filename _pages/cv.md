@@ -64,10 +64,12 @@ redirect_from:
 ---
 
 ## Honors & Awards
+* **Outstanding Talent Scholarship in Science and Engineering**, SKKU (Fall 2026)
 * **Chuncheon Talent Development Scholarship** (External Merit Scholarship), Chuncheon Talent Development Scholarship Foundation (Spring 2026)
 * **Insong Foundation Scholarship** (External Merit Scholarship), Insong Cultural Foundation (Fall 2025)
 * **Mathematics Alumni Association Scholarship**, SKKU (Fall 2025)
-* **Semester High Honors (Top 5% GPA)**, SKKU (Spring 2024, Fall 2025)
+* **Academic Excellence Scholarship (Highest Distinction, 3% GPA)**, SKKU (Fall 2026)
+* **Academic Excellence Scholarship (Distinction, 5% GPA)**, SKKU (Spring 2024, Fall 2025)
 * **Student Success Creativity Scholarship** (Top 5 of the College of Science), SKKU (Spring 2024)
 
 ---
